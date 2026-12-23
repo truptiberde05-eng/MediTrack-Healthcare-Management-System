@@ -1,0 +1,15 @@
+# Copy this file to  backend/config/application.properties  and fill in YOUR OWN values.
+# The copy is ignored by Git, so your passwords never reach GitHub.
+# Spring Boot loads ./config/application.properties automatically when you run the backend from the backend folder.
+
+# PostgreSQL password you chose when installing PostgreSQL
+spring.datasource.password=<your-postgres-password>
+
+# A long random text (at least 32 characters) used to sign login tokens. Make up your own.
+app.jwt.secret=<your-own-random-secret-at-least-32-characters>
+
+# Optional demo logins. An account is created only if you set its password here.
+# Passwords must be at least 8 characters with upper case, lower case, a digit and a symbol (recommended).
+app.demo.admin-password=<choose-a-password>
+app.demo.doctor-password=<choose-a-password>
+app.demo.receptionist-password=<choose-a-password>

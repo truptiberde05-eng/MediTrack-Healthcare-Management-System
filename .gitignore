@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+target/
+*.class
+*.log
+
+# Secrets - never commit these
+.env
+.env.local
+.env.*.local
+backend/config/application.properties
+backend/config/application-*.properties
+*.pem
+*.key
+
+# IDEs and OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+coverage/
